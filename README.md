@@ -55,12 +55,16 @@
 
 - **Masters:** Contains MP4 files from Gemini AI (not included in this repo)
 - **Converted:** Converted MP4 to GIF using ffmpeg (`Scripts/mp42gif.sh`)
+- **Missing_Santa:** Displayed on Christmas Eve, Santa is missing, just gifs of people trying to locate Santa and such.
+- **Vacation_Santa:** Displayed on Christmas Day, update statup.sh if christmas is celibrated on 25:th, Santa is on vacation.
+- **November:** Displayed in November, all gifs are of a sleeping Santa.
 - **Scripts:** Contains scripts used in project
 
 ## Example
 
 ![Santa sleeping GIF](https://raw.githubusercontent.com/nblom/christmas-led-hub75/refs/heads/main/Converted/Santa_sleeping.gif)
-
+![Christmas Heist and recovery GIF](https://raw.githubusercontent.com/nblom/christmas-led-hub75/refs/heads/main/Converted/Christmas_Heist_and_Recovery.gif)
+![Santa got stuck with rudolf GIF](Santa-stuck-rudolf.gif)
 
 ## Crontab
 
