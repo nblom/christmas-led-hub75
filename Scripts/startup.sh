@@ -1,7 +1,11 @@
 #!/usr/bin/bash
 
 # Check if current month is November (month 11)
-MONTH=$(date +%m)
+let MONTH=$(date +%m)
+let DAY=$(date +%d)
+
+# Use Converted folder as default
+FILE="Converted/*"
 
 if [ "$MONTH" = "11" ]; then
     # Select a random file from November folder
@@ -10,9 +14,15 @@ if [ "$MONTH" = "11" ]; then
         # Fallback to Converted if November folder is empty
         FILE="Converted/*"
     fi
-else
-    # Use Converted folder for other months
-    FILE="Converted/*"
+elif [ "$MONTH" = "12" ]; then
+    if [ "$DAY" -eq "24" ]; then
+        FILE="Missing_Santa/*"
+    fi
+    if [ "$DAY" -gt "24" ]; then
+        FILE="Vacation_Santa/*"
+    fi
+elif [ "$MONTH" = "1" ]; then
+    FILE="Vacation_Santa/*"
 fi
 
 ../rpi-rgb-led-matrix/utils/led-image-viewer \
